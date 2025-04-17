@@ -29,6 +29,7 @@ replay_pid*
 # VSCode
 .vscode
 .idea
+.devcontainer
 
 # MacOS artifacts
 .DS_Store

@@ -55,7 +55,7 @@ LGUE:   Data   GUESS ;
 LANS:   Data   ANS ;
 LLOO:   Data   LOOP ;
 LINP:   Data   INPUT ;
-LILO:   Data   ILOOP ;
+LILO:   Data   LOOP ;
 LLKE:   Data   LKEY ;
 R0:     Data   0 ;
 R1:     Data   0 ;
@@ -154,7 +154,7 @@ LOOP:   STR 2,0,R2,0    ; Store Counter to Memory
         JSR             ; Call Input Function with  "GUESS"
         ---             ; Store Return Value (Load R1,R2) (Store R0)
         JSR             ; Search for closest number
-        AIR 2,15        ; Add 15 to String Pointer <}
+ADD:    AIR 2,15        ; Add 15 to String Pointer <}
         AIR 2,15        ; Add 15 to String Pointer <(+40 to next string)
         AIR 2,10        ; Add 10 to String Pointer <}
         ---             ; Move Return to R2

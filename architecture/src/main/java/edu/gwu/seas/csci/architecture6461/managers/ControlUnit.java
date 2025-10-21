@@ -149,7 +149,7 @@ public final class ControlUnit {
      */
     public void executeInstruction(MachineInstruction instruction) {
         LOGGER.log(Level.INFO, "Executing instruction: {0}.", instruction.toString());
-        Opcode code = instruction.getOpcode();
+        val code = instruction.getOpcode();
         switch (code) {
             case LDR: this.LDR(instruction);
                 break;
@@ -537,7 +537,7 @@ public final class ControlUnit {
     private void checkAddress(int instruction) {
         if (instruction == -1) {
             LOGGER.severe("Illegal memory address used beyond 2048.");
-            var code = MachineFaultCode.ILLEGALMEMORYADDRESSBEYOND2048;
+            val code = MachineFaultCode.ILLEGALMEMORYADDRESSBEYOND2048;
             int mfrCode = MachineFaultCode.toInteger(code);
             this.cpu.getMachineFaultRegister().setValue(mfrCode);
         }
@@ -625,9 +625,10 @@ public final class ControlUnit {
         switch (rx.getName()) {
             case "R0":
                 return this.cpu.getGpRegister1();
+            case "R1":
+                return this.cpu.getGpRegister2();
             case "R2":
                 return this.cpu.getGpRegister3();
-            case "R1":
             case "R3":
             default:
                 return null;

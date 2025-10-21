@@ -33,6 +33,6 @@ public class OpcodeToFromIntTest {
     @Test
     public void testOpcodeToFromInt() {
         Assert.assertEquals(value, Opcode.toInteger(code));
-        Assert.assertEquals(code, Opcode.fromInteger(value));
+        Assert.assertSame(code, Opcode.fromInteger(value));
     }
 }

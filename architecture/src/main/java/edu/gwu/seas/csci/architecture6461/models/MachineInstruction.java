@@ -152,13 +152,17 @@ public class MachineInstruction {
     }
 
     public Integer getAddress() {
+        val immed = (this.operands.get(Operand.IMMED) != null)
+            ? this.operands.get(Operand.IMMED)
+            : null;
+
+        val count = (this.operands.get(Operand.COUNT) != null)
+            ? this.operands.get(Operand.COUNT)
+            : immed;
+
         return (this.operands.get(Operand.ADDRESS) != null)
-                    ? this.operands.get(Operand.ADDRESS)
-                    : (this.operands.get(Operand.COUNT) != null)
-                        ? this.operands.get(Operand.COUNT)
-                        : (this.operands.get(Operand.IMMED) != null)
-                            ? this.operands.get(Operand.IMMED)
-                            : null;
+            ? this.operands.get(Operand.ADDRESS)
+            : count;  // => ADDRESS | COUNT | IMMED | null
     }
 
     public int getValue() {

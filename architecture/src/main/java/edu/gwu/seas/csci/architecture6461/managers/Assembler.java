@@ -314,13 +314,11 @@ public final class Assembler {
             outputPath = Files.createDirectories(Paths.get(path));
             outputFile = outputPath.resolve(Paths.get(path, "assembled/program.lst"));
             outputFile.getParent().toFile().mkdirs();
-            outputFile.toFile().createNewFile();
-
+            outputFile.toFile().createNewFile();  // NOSONAR
             // **IGNORE: Do something with the "boolean" value returned. sonarlint(java:S899)**
             // There is a try/catch around the overall statement, and the return value
             // simply tells us if a new file was created or not. We don't need to do anything in
             // cases where file was simply overwritten.
-
         }
         else {
             outputPath = Files.createDirectories(Paths.get(path).getParent());

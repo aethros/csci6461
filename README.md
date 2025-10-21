@@ -20,11 +20,11 @@ To run:
 java \
     -agentlib:jdwp=transport=dt_socket,server=y,suspend=y,address=localhost:5050 \
     --module-path \
-        $PWD/architecture/target/classes:$M2_REPO/org/openjfx/javafx-base/17.0.10/javafx-base-17.0.10-linux.jar:$M2_REPO/org/openjfx/javafx-fxml/17.0.10/javafx-fxml-17.0.10-linux.jar:$M2_REPO/org/openjfx/javafx-controls/17.0.10/javafx-controls-17.0.10-linux.jar:$M2_REPO/org/openjfx/javafx-graphics/17.0.10/javafx-graphics-17.0.10-linux.jar:$M2_REPO/org/projectlombok/lombok/1.18.30/lombok-1.18.30.jar \
+        $PWD/architecture/target/classes:$M2_REPO/org/openjfx/javafx-base/22.0.2/javafx-base-22.0.2-linux.jar:$M2_REPO/org/openjfx/javafx-fxml/22.0.2/javafx-fxml-22.0.2-linux.jar:$M2_REPO/org/openjfx/javafx-controls/22.0.2/javafx-controls-22.0.2-linux.jar:$M2_REPO/org/openjfx/javafx-graphics/22.0.2/javafx-graphics-22.0.2-linux.jar:$M2_REPO/org/projectlombok/lombok/1.18.32/lombok-1.18.32.jar \
     --add-modules \
         edu.gwu.seas.csci.architecture6461 \
     -classpath \
-        $M2_REPO/org/openjfx/javafx-base/17.0.10/javafx-base-17.0.10.jar:$M2_REPO/org/openjfx/javafx-fxml/17.0.10/javafx-fxml-17.0.10.jar:$M2_REPO/org/openjfx/javafx-controls/17.0.10/javafx-controls-17.0.10.jar:$M2_REPO/org/openjfx/javafx-graphics/17.0.10/javafx-graphics-17.0.10.jar \
+        $M2_REPO/org/openjfx/javafx-base/22.0.2/javafx-base-22.0.2.jar:$M2_REPO/org/openjfx/javafx-fxml/22.0.2/javafx-fxml-22.0.2.jar:$M2_REPO/org/openjfx/javafx-controls/22.0.2/javafx-controls-22.0.2.jar:$M2_REPO/org/openjfx/javafx-graphics/22.0.2/javafx-graphics-22.0.2.jar \
     --module \
         edu.gwu.seas.csci.architecture6461/edu.gwu.seas.csci.architecture6461.App \
     -jar \

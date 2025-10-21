@@ -32,6 +32,6 @@ public class OpcodeFromInstructionTest {
 
     @Test
     public void testGetOpcodeFromInstruction() {
-        Assert.assertEquals(code, InstructionUtils.opcodeFromInstruction(instruction));
+        Assert.assertSame(code, InstructionUtils.opcodeFromInstruction(instruction));
     }
 }

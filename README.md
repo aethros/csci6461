@@ -1,5 +1,5 @@
-# csci6461
-csci6461 java cisc cpu vm
+# CPU Simulator
+java cisc cpu vm
 
 ## Getting Started:
 To build:
